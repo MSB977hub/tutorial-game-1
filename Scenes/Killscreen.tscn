@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c2pua454h4lq5"]
+
+[ext_resource type="Script" uid="uid://mppo7h4bkvvo" path="res://Scripts/killscreen.gd" id="1_xcusl"]
+
+[node name="Killscreen" type="Area2D" unique_id=666852525]
+collision_mask = 2
+script = ExtResource("1_xcusl")
+
+[node name="Timer" type="Timer" parent="." unique_id=1348482573]
+wait_time = 0.35
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

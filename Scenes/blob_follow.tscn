@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://bm00s8owkk7ry"]
+
+[ext_resource type="Texture2D" uid="uid://dpxgldmbs2x05" path="res://Assets/sprites/slime_purple.png" id="1_516hq"]
+[ext_resource type="Script" uid="uid://djc3k3dafjggi" path="res://Scripts/blob_follow.gd" id="1_bsptq"]
+[ext_resource type="PackedScene" uid="uid://c2pua454h4lq5" path="res://Scenes/Killscreen.tscn" id="2_b7sfx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38wwj"]
+atlas = ExtResource("1_516hq")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_inw1v"]
+atlas = ExtResource("1_516hq")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6q7et"]
+atlas = ExtResource("1_516hq")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mdnll"]
+atlas = ExtResource("1_516hq")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7sfx"]
+atlas = ExtResource("1_516hq")
+region = Rect2(0, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bsptq"]
+atlas = ExtResource("1_516hq")
+region = Rect2(24, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q38lj"]
+atlas = ExtResource("1_516hq")
+region = Rect2(48, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ywy8r"]
+atlas = ExtResource("1_516hq")
+region = Rect2(72, 24, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_38wwj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_38wwj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_inw1v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6q7et")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mdnll")
+}],
+"loop": 0,
+"name": &"awaken",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7sfx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bsptq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q38lj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ywy8r")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bsptq"]
+size = Vector2(18, 22)
+
+[node name="blob_follow" type="Node2D" unique_id=615158846]
+script = ExtResource("1_bsptq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1847540510]
+position = Vector2(0, -24.000002)
+scale = Vector2(1.9166666, 1.9999998)
+sprite_frames = SubResource("SpriteFrames_38wwj")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.2956707
+
+[node name="Killscreen" parent="." unique_id=666852525 instance=ExtResource("2_b7sfx")]
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killscreen" unique_id=1805706834]
+visibility_layer = 3
+position = Vector2(0, -11)
+shape = SubResource("RectangleShape2D_bsptq")

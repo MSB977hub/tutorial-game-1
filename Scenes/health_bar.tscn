@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cyb2lxpulg0s5"]
+
+[ext_resource type="Texture2D" uid="uid://brc1ivv4vi62y" path="res://Assets/sprites/healthbar_under.png" id="1_m34ix"]
+[ext_resource type="Texture2D" uid="uid://bm2p4o16kvil4" path="res://Assets/sprites/healthbar_fill.png" id="2_qay8w"]
+
+[node name="Healthbar" type="Node2D" unique_id=602221333]
+
+[node name="Under_sprite" type="Sprite2D" parent="." unique_id=1129506499]
+position = Vector2(-12, -36)
+scale = Vector2(0.23076925, 0.33333346)
+texture = ExtResource("1_m34ix")
+centered = false
+
+[node name="Over_sprite" type="Sprite2D" parent="." unique_id=1665403883]
+position = Vector2(-11.999997, -36)
+scale = Vector2(0.23076919, 0.33333325)
+texture = ExtResource("2_qay8w")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 104, 12)

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dnkjx2gn0w1hy"]
+
+[ext_resource type="Texture2D" uid="uid://ctstvwad5wge3" path="res://Assets/sprites/fruit.png" id="1_o20pv"]
+[ext_resource type="Script" uid="uid://cdetssub05pn2" path="res://Scripts/fruit.gd" id="1_t6yr1"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bxvs1"]
+radius = 6.0
+height = 16.0
+
+[node name="Fruit" type="Area2D" unique_id=514006809]
+collision_mask = 2
+script = ExtResource("1_t6yr1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1210238654]
+scale = Vector2(1.4545455, 1.3846154)
+texture = ExtResource("1_o20pv")
+region_enabled = true
+region_rect = Rect2(1.8901634, 34.068787, 11.1725445, 13.013691)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1115612374]
+position = Vector2(1, 1)
+shape = SubResource("CapsuleShape2D_bxvs1")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

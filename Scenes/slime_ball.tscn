@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://dr2noe22gtsqy"]
+
+[ext_resource type="Script" uid="uid://bd4g08r1bclux" path="res://Scripts/slime_ball.gd" id="1_43his"]
+[ext_resource type="Texture2D" uid="uid://ce8vck725ayme" path="res://Assets/sprites/slime_ball_splat.png" id="1_pv478"]
+[ext_resource type="Texture2D" uid="uid://c6ksn8xrgcjax" path="res://Assets/sprites/world_tileset.png" id="2_43his"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_srpuv"]
+atlas = ExtResource("1_pv478")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bk5pt"]
+atlas = ExtResource("1_pv478")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_14ylq"]
+atlas = ExtResource("1_pv478")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sadk8"]
+atlas = ExtResource("1_pv478")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_me2pr"]
+atlas = ExtResource("1_pv478")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vxki1"]
+atlas = ExtResource("2_43his")
+region = Rect2(208, 144, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s2kbn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_srpuv")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bk5pt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_14ylq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sadk8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_me2pr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vxki1")
+}],
+"loop": 0,
+"name": &"splat",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n8duj"]
+radius = 4.0
+height = 10.0
+
+[node name="slime ball" type="Area2D" unique_id=804452726]
+script = ExtResource("1_43his")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=151156933]
+z_index = 4
+sprite_frames = SubResource("SpriteFrames_s2kbn")
+animation = &"splat"
+autoplay = "idle"
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1278442844]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_n8duj")

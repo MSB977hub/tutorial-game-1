@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://bn3ckxic3udls"]
+
+[ext_resource type="Texture2D" uid="uid://bavjp24aobo7m" path="res://Assets/sprites/trophy_shine.png" id="1_4k5j2"]
+[ext_resource type="Script" uid="uid://cfthqshbbafl7" path="res://Scripts/trophy.gd" id="1_kn7si"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kn7si"]
+atlas = ExtResource("1_4k5j2")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_18cdb"]
+atlas = ExtResource("1_4k5j2")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tn7ip"]
+atlas = ExtResource("1_4k5j2")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h8e0y"]
+atlas = ExtResource("1_4k5j2")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0g7rx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kn7si")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_18cdb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tn7ip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h8e0y")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uckt5"]
+size = Vector2(28, 34.5)
+
+[node name="Trophy" type="Node2D" unique_id=312162134]
+script = ExtResource("1_kn7si")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1251400266]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_0g7rx")
+autoplay = "default"
+frame_progress = 0.7810571
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2077025949]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=37408713]
+position = Vector2(0, -3.75)
+shape = SubResource("RectangleShape2D_uckt5")
+
+[node name="Timer" type="Timer" parent="." unique_id=218247137]
+one_shot = true
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

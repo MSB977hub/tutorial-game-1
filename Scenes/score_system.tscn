@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ghgmeio2rary"]
+
+[ext_resource type="Script" uid="uid://c6hkovbfukijj" path="res://Scripts/score_system.gd" id="1_i064m"]
+
+[node name="score_system" type="Label" unique_id=2063779747]
+offset_right = 40.0
+offset_bottom = 23.0
+resize_font_to_fit = true
+script = ExtResource("1_i064m")

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cbcc1xixlbmoy"]
+
+[ext_resource type="Texture2D" uid="uid://1dqrbtd6o3l2" path="res://Assets/sprites/platforms.png" id="1_librc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xpicn"]
+size = Vector2(32, 10)
+
+[node name="2block_platform_snow" type="AnimatableBody2D" unique_id=1043205756]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2110829236]
+texture = ExtResource("1_librc")
+region_enabled = true
+region_rect = Rect2(15.530285, 47.775604, 32.58002, 9.5340805)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=213412127]
+shape = SubResource("RectangleShape2D_xpicn")
+one_way_collision = true
