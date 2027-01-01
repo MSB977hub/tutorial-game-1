@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c6lk2egesfptb"]
+
+[ext_resource type="Texture2D" uid="uid://1dqrbtd6o3l2" path="res://Assets/sprites/platforms.png" id="1_5o2sp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ese8"]
+size = Vector2(32, 9)
+
+[node name="2block_platform_red" type="AnimatableBody2D" unique_id=1270614761]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=97784668]
+position = Vector2(0, -1)
+texture = ExtResource("1_5o2sp")
+region_enabled = true
+region_rect = Rect2(15.969051, 31.370232, 32.07841, 9.756821)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1439078875]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_6ese8")
+one_way_collision = true

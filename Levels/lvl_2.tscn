@@ -307,7 +307,7 @@ next_level = "uid://bdf1oswj2ttlm"
 
 [node name="Trophy" parent="." unique_id=1718303269 instance=ExtResource("7_qfvk2")]
 position = Vector2(2072, 227)
-next_level = "uid://df50t4ib60sxk"
+next_level = "uid://d1ughmhlgxyqm"
 
 [node name="Trophy_fake" parent="." unique_id=1219461611 node_paths=PackedStringArray("teleport_target") instance=ExtResource("7_qfvk2")]
 position = Vector2(-481, 212)
@@ -331,6 +331,17 @@ offset_bottom = -54.0
 theme_override_colors/font_color = Color(0.09803922, 0.3254902, 0.16862746, 1)
 theme_override_fonts/font = ExtResource("10_dm87q")
 text = "Level 2
+"
+
+[node name="warning for baus" type="Label" parent="." unique_id=2009044280]
+offset_left = 2001.0
+offset_top = 147.0
+offset_right = 2145.0
+offset_bottom = 201.0
+theme_override_colors/font_color = Color(0.09803922, 0.3254902, 0.16862746, 1)
+theme_override_fonts/font = ExtResource("10_dm87q")
+text = "Next is 
+boss level
 "
 
 [node name="2block_platform_desert2" parent="." unique_id=1477612766 instance=ExtResource("8_qfvk2")]

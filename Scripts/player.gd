@@ -60,7 +60,7 @@ var health = full_health
 func get_health():
 	return health
 
-func take_damage(amount: int) -> void:
+func take_damage(amount: int,type='def') -> void:
 	if health <= 0:
 		return
 	health -= amount
@@ -72,11 +72,15 @@ func take_damage(amount: int) -> void:
 	#death animation
 	if health <= 0:
 		hurt_time=999
-		animated_sprite.play("death")
-		Engine.time_scale=0.5 #scales time down(looks cool)
-		print("You died!!!")
+		if type == 'def':
+			animated_sprite.play("death")
+			Engine.time_scale=0.5 #scales time down(looks cool)
+			timer.start()
+		elif type == 'burn':
+			animated_sprite.play("burn")
+			timer.start(1.5)
 		basic.death_coins()
-		timer.start()
+
 
 func _on_timer_timeout() -> void:
 	Engine.time_scale=1
