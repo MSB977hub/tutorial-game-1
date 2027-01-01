@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cn7tr4pcjue7a"
-path="res://.godot/imported/dragon_firebreath_close.png-c912dd30aeafe3cbae362b90e3dc79f4.ctex"
+uid="uid://byrjs7s7tuns7"
+path="res://.godot/imported/trophy.png-8e348c869c6aa11d0ed7633199f4342f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/fonts/dragon_firebreath_close.png"
-dest_files=["res://.godot/imported/dragon_firebreath_close.png-c912dd30aeafe3cbae362b90e3dc79f4.ctex"]
+source_file="res://Assets/sprites/trophy.png"
+dest_files=["res://.godot/imported/trophy.png-8e348c869c6aa11d0ed7633199f4342f.ctex"]
 
 [params]
 

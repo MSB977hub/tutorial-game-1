@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bavjp24aobo7m" path="res://Assets/sprites/trophy_shine.png" id="1_4k5j2"]
 [ext_resource type="Script" uid="uid://cfthqshbbafl7" path="res://Scripts/trophy.gd" id="1_kn7si"]
+[ext_resource type="Texture2D" uid="uid://byrjs7s7tuns7" path="res://Assets/sprites/trophy.png" id="3_18cdb"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kn7si"]
 atlas = ExtResource("1_4k5j2")
@@ -18,6 +19,10 @@ region = Rect2(32, 0, 16, 16)
 [sub_resource type="AtlasTexture" id="AtlasTexture_h8e0y"]
 atlas = ExtResource("1_4k5j2")
 region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0g7rx"]
+atlas = ExtResource("3_18cdb")
+region = Rect2(0, 0, 360, 360)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_0g7rx"]
 animations = [{
@@ -37,6 +42,14 @@ animations = [{
 "loop": 1,
 "name": &"default",
 "speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0g7rx")
+}],
+"loop": 1,
+"name": &"new_def_not_ai",
+"speed": 5.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uckt5"]
@@ -46,10 +59,11 @@ size = Vector2(28, 34.5)
 script = ExtResource("1_kn7si")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1251400266]
-scale = Vector2(2, 2)
+position = Vector2(-1.1920929e-07, -7)
+scale = Vector2(0.12222224, 0.13333334)
 sprite_frames = SubResource("SpriteFrames_0g7rx")
-autoplay = "default"
-frame_progress = 0.7810571
+animation = &"new_def_not_ai"
+autoplay = "new_def_not_ai"
 
 [node name="Area2D" type="Area2D" parent="." unique_id=2077025949]
 collision_mask = 2
