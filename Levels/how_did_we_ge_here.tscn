@@ -191,7 +191,7 @@ offset_left = -107.0
 offset_top = -44.0
 offset_right = 11.0
 offset_bottom = 22.0
-theme_override_colors/font_color = Color(0.09803922, 0.3254902, 0.16862746, 1)
+theme_override_colors/font_color = Color(0.09803922, 0.8039216, 0.16862746, 1)
 theme_override_fonts/font = ExtResource("5_n6hkh")
 text = "Your Score is 
 XXX"
@@ -202,7 +202,7 @@ offset_left = 23.0
 offset_top = -13.0
 offset_right = 81.0
 offset_bottom = -5.0
-theme_override_colors/font_color = Color(0.09803922, 0.3254902, 0.16862746, 1)
+theme_override_colors/font_color = Color(0.09803922, 0.8039216, 0.16862746, 1)
 theme_override_fonts/font = ExtResource("5_n6hkh")
 text = "Play Again"
 horizontal_alignment = 1

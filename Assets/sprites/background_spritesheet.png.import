@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhwwoymmhea5x"
-path="res://.godot/imported/sunny_sheet_4x8.png-6aa22f9d14605926fe0ae7491816ed26.ctex"
+uid="uid://dk36q7itnigpx"
+path="res://.godot/imported/background_spritesheet.png-82cec7addc0130167beb75d119547c0a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/sprites/sunny_sheet_4x8.png"
-dest_files=["res://.godot/imported/sunny_sheet_4x8.png-6aa22f9d14605926fe0ae7491816ed26.ctex"]
+source_file="res://Assets/sprites/background_spritesheet.png"
+dest_files=["res://.godot/imported/background_spritesheet.png-82cec7addc0130167beb75d119547c0a.ctex"]
 
 [params]
 
